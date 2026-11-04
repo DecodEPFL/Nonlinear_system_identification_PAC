@@ -1,0 +1,6 @@
+torch>=2.3
+numpy>=1.24.4
+scipy>=1.13.1
+matplotlib>=3.8.4
+# certified deep state-space models (DeepSSM / ContextualDeepSSM)
+neural-ssm @ git+https://github.com/DecodEPFL/SSM.git
